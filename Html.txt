@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Bhartiya Cafe</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+
+body{
+margin:0;
+font-family:'Poppins',sans-serif;
+background:#F5E9DA;
+color:#1B1B1B;
+}
+
+h1,h2,h3{
+font-family:'Playfair Display',serif;
+}
+
+.container{
+width:90%;
+max-width:1200px;
+margin:auto;
+}
+
+button{
+padding:12px 25px;
+border:none;
+border-radius:5px;
+cursor:pointer;
+font-weight:500;
+}
+
+.btn-primary{
+background:#C8A45D;
+color:white;
+}
+
+.btn-secondary{
+background:#2B1D16;
+color:white;
+}
+
+header{
+position:fixed;
+top:0;
+width:100%;
+background:#1B1B1B;
+color:white;
+padding:15px 0;
+z-index:10;
+}
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+nav a{
+color:white;
+margin-left:20px;
+text-decoration:none;
+}
+
+.hero{
+height:100vh;
+background:linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.6)),
+url("https://images.unsplash.com/photo-1509042239860-f550ce710b93");
+background-size:cover;
+background-position:center;
+display:flex;
+align-items:center;
+color:white;
+text-align:center;
+}
+
+.hero h1{
+font-size:55px;
+margin-bottom:10px;
+}
+
+.hero p{
+font-size:20px;
+margin-bottom:25px;
+}
+
+.section{
+padding:80px 0;
+}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:30px;
+}
+
+.card{
+background:white;
+padding:25px;
+border-radius:10px;
+box-shadow:0 5px 15px rgba(0,0,0,0.08);
+text-align:center;
+}
+
+.menu-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.menu-card{
+background:#fff;
+padding:25px;
+border-radius:10px;
+box-shadow:0 4px 12px rgba(0,0,0,0.08);
+}
+
+.testimonials{
+background:#2B1D16;
+color:white;
+text-align:center;
+}
+
+.testimonial{
+margin:20px 0;
+font-size:18px;
+}
+
+.instagram{
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:10px;
+}
+
+.instagram img{
+width:100%;
+height:200px;
+object-fit:cover;
+border-radius:6px;
+}
+
+.location{
+background:#fff;
+text-align:center;
+}
+
+.cta{
+background:#1B1B1B;
+color:white;
+text-align:center;
+padding:60px 20px;
+}
+
+footer{
+background:#2B1D16;
+color:white;
+text-align:center;
+padding:20px;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="container">
+<nav>
+<h2>The Bhartiya Cafe</h2>
+<div>
+<a href="#">Menu</a>
+<a href="#">Reviews</a>
+<a href="#">Location</a>
+</div>
+</nav>
+</div>
+</header>
+
+<section class="hero">
+<div class="container">
+<h1>The Bhartiya Cafe</h1>
+<p>Taste. Comfort. Community.</p>
+<p>A cozy café in Airoli serving delicious breakfasts, rich coffee, and comforting meals.</p>
+<button class="btn-primary">View Menu</button>
+<button class="btn-secondary">Get Directions</button>
+</div>
+</section>
+
+<section class="section">
+<div class="container">
+<h2 style="text-align:center">Why People Love The Bhartiya Cafe</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>🥐 Delicious Breakfast</h3>
+<p>Start your morning with fresh Indian café favorites.</p>
+</div>
+
+<div class="card">
+<h3>☕ Perfect Coffee</h3>
+<p>Great coffee that makes conversations better.</p>
+</div>
+
+<div class="card">
+<h3>🍽 Comfort Food</h3>
+<p>Simple, tasty meals loved by locals.</p>
+</div>
+
+<div class="card">
+<h3>🤝 Friendly Service</h3>
+<p>Warm service that feels like home.</p>
+</div>
+
+</div>
+</div>
+</section>
+
+<section class="section">
+<div class="container">
+
+<h2 style="text-align:center">Signature Menu</h2>
+
+<div class="menu-grid">
+
+<div class="menu-card">
+<h3>Breakfast</h3>
+<p>Masala Omelette</p>
+<p>Poha</p>
+<p>Toast & Butter</p>
+</div>
+
+<div class="menu-card">
+<h3>Cafe Drinks</h3>
+<p>Classic Coffee</p>
+<p>Cold Coffee</p>
+<p>Cutting Chai</p>
+</div>
+
+<div class="menu-card">
+<h3>Comfort Bites</h3>
+<p>Burgers</p>
+<p>Maggi</p>
+<p>Fries</p>
+</div>
+
+<div class="menu-card">
+<h3>Milkshakes</h3>
+<p>Chocolate</p>
+<p>Strawberry</p>
+<p>Vanilla</p>
+</div>
+
+</div>
+
+</div>
+</section>
+
+<section class="section">
+<div class="container">
+
+<h2 style="text-align:center">More Than a Café — A Daily Ritual</h2>
+
+<p style="text-align:center;max-width:700px;margin:auto">
+Whether you're starting your morning, catching up with friends, or taking a break from work,
+The Bhartiya Cafe offers the perfect space to relax and enjoy delicious food.
+</p>
+
+</div>
+</section>
+
+<section class="section testimonials">
+
+<div class="container">
+
+<h2>Customer Love</h2>
+
+<div class="testimonial">⭐ Excellent place to eat breakfast.</div>
+<div class="testimonial">⭐ Very tasty food and good service.</div>
+<div class="testimonial">⭐ Best place to visit with friends.</div>
+<div class="testimonial">⭐ Ek number experience.</div>
+
+</div>
+</section>
+
+<section class="section">
+<div class="container">
+
+<h2 style="text-align:center">Instagram Moments</h2>
+
+<div class="instagram">
+
+<img src="https://images.unsplash.com/photo-1550547660-d9450f859349">
+<img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93">
+<img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085">
+<img src="https://images.unsplash.com/photo-1470337458703-46ad1756a187">
+
+</div>
+
+</div>
+</section>
+
+<section class="section location">
+
+<div class="container">
+
+<h2>Visit Us</h2>
+
+<p>The Bhartiya Cafe</p>
+<p>Empire Tower, MIDC, Airoli, Navi Mumbai</p>
+<p>Opening Hours: 8:00 AM – 7:00 PM</p>
+<p>Closed Sunday</p>
+
+<button class="btn-primary">Get Directions</button>
+
+</div>
+
+</section>
+
+<section class="cta">
+
+<h2>Your New Favorite Café Awaits</h2>
+
+<button class="btn-primary">Visit Today</button>
+<button class="btn-secondary">Order Food</button>
+
+</section>
+
+<footer>
+
+<p>© 2026 The Bhartiya Cafe | Where Indian Flavours Meet Modern Café Culture</p>
+
+</footer>
+
+</body>
+</html>
